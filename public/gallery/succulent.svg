@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#F8FAFC"/>
+  <ellipse cx="400" cy="420" rx="200" ry="180" fill="#10B981" opacity="0.35"/>
+  <ellipse cx="400" cy="400" rx="120" ry="100" fill="#10B981"/>
+  <ellipse cx="360" cy="380" rx="40" ry="55" fill="#34D399" transform="rotate(-20 360 380)"/>
+  <ellipse cx="440" cy="380" rx="40" ry="55" fill="#34D399" transform="rotate(20 440 380)"/>
+  <text x="400" y="720" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0F172A">Succulent rosette</text>
+</svg>

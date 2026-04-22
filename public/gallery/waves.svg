@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500">
+  <rect width="1100" height="500" fill="#0EA5E9" opacity="0.25"/>
+  <path d="M0 280 Q275 220 550 280 T1100 280 V500 H0 Z" fill="#0F172A" opacity="0.15"/>
+  <path d="M0 320 Q275 260 550 320 T1100 320 V500 H0 Z" fill="#10B981" opacity="0.2"/>
+  <text x="550" y="440" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#0F172A">Pacific surf</text>
+</svg>

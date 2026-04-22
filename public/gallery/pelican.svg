@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650">
+  <rect width="900" height="650" fill="#BAE6FD"/>
+  <ellipse cx="450" cy="340" rx="200" ry="90" fill="#F8FAFC"/>
+  <path d="M280 360 Q450 280 620 360 L580 400 Q450 420 320 400 Z" fill="#0F172A"/>
+  <circle cx="520" cy="330" r="12" fill="#0F172A"/>
+  <text x="450" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0F172A">Brown Pelican</text>
+</svg>

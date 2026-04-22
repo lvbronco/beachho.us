@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" width="700" height="900">
+  <rect width="700" height="900" fill="#F0F9FF"/>
+  <ellipse cx="350" cy="420" rx="90" ry="140" fill="#10B981" opacity="0.9"/>
+  <ellipse cx="380" cy="380" rx="25" ry="18" fill="#0F172A"/>
+  <path d="M320 360 Q350 300 420 340" stroke="#FDE047" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="350" y="820" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0F172A">Hummingbird</text>
+</svg>

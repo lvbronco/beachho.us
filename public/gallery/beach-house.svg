@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750">
+  <rect width="1000" height="750" fill="#E2E8F0"/>
+  <path d="M200 450 L500 250 L800 450 V650 H200 Z" fill="#0F172A" opacity="0.85"/>
+  <rect x="420" y="520" width="160" height="130" fill="#FDE047" opacity="0.4"/>
+  <text x="500" y="710" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0F172A">Beach house</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+  <rect width="900" height="700" fill="#ECFDF5"/>
+  <circle cx="450" cy="320" r="120" fill="#10B981" opacity="0.85"/>
+  <circle cx="400" cy="300" r="30" fill="#FDE047"/>
+  <circle cx="500" cy="340" r="28" fill="#FDE047"/>
+  <text x="450" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#0F172A">Native Milkweed</text>
+</svg>
